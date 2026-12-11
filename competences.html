@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Portfolio-Hugo-GANGNEUX</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+              integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        
+        <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Hugo GANGNEUX</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Accueil</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="bts-sio.html">BTS SIO</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="projets.html">Projets</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="stages.html">Stages</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="competences.html">Compétences</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="veille.html">Veille technologique</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="certifications.html">Certifications</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+      
+    </div>
+  </div>
+</nav><main class="container py-5 mt-5">
+    <div class="text-center mb-5">
+            <h1 class="display-4 fw-light text-uppercase tracking-widest">Mes Compétences</h1>
+            <div class="border-top border-primary border-4 w-25 mx-auto"></div>
+    </div>
+
+    <h2 class="h4 fw-light text-uppercase mb-2">Ce que je fais en cours</h2>
+    <p class="text-secondary mb-4">Mes travaux pratiques et fiches de BTS SIO, avec les documents à consulter.</p>
+    <ul class="nav nav-pills justify-content-center gap-2 mb-5" id="onglets-cours" role="tablist">
+        <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#dev" type="button" role="tab">Développement</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#support" type="button" role="tab">Systèmes et infrastructure</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#cyber" type="button" role="tab">Cybersécurité</button></li>
+    </ul>
+    <!-- Pour ajouter un PDF : copier une carte « col-md-6 col-lg-4 » dans la section voulue, changer le titre et le lien, et déposer le PDF dans assets/Cours/ -->
+    <div class="tab-content mb-5">
+    <section class="tab-pane fade show active" id="dev" role="tabpanel">
+        <p class="text-secondary">Cours de <strong>Symfony</strong> (framework PHP, architecture MVC, Doctrine ORM, Twig) avec le projet <em>clubJudo</em> : gestion des catégories, des adhérents et de leurs ceintures.</p>
+        
+        <h3 class="h5 fw-semibold mt-4 mb-1">Fiches de révision</h3>
+        <p class="text-secondary small mb-3">Les cinq fiches de synthèse préparées pour le contrôle.</p>
+        <div class="row g-3 mb-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-primary fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">1/5 – Architecture et environnement</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Structure d&#x27;un projet Symfony, outils et environnement de travail.</p>
+                        <a href="assets/Cours/Developpement/revision_1_architecture_environnement.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-primary">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-primary fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">2/5 – Entités, ORM et migrations</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Doctrine ORM, création des entités et migrations de la base.</p>
+                        <a href="assets/Cours/Developpement/revision_2_entites_orm_migrations.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-primary">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-primary fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">3/5 – Les liens entre les classes</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">OneToOne, ManyToOne, OneToMany, ManyToMany et classe porteuse de propriétés.</p>
+                        <a href="assets/Cours/Developpement/revision_3_liens_classes.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-primary">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-primary fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">4/5 – Contrôleur, routes et CRUD</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Contrôleurs, routes et opérations CRUD.</p>
+                        <a href="assets/Cours/Developpement/revision_4_controleur_routes_crud.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-primary">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-primary fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">5/5 – Twig et les formulaires</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Moteur de templates Twig et gestion des formulaires.</p>
+                        <a href="assets/Cours/Developpement/revision_5_twig_formulaires.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-primary">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <h3 class="h5 fw-semibold mt-4 mb-1">Fiches de procédure</h3>
+        <p class="text-secondary small mb-3">Des procédures pas à pas pour refaire chaque TP.</p>
+        <div class="row g-3 mb-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-success bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-success fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Installation de Debian</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Procédure d&#x27;installation de la machine virtuelle Debian.</p>
+                        <a href="assets/Cours/Developpement/procedure_installation_debian.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-success">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-success bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-success fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Configuration de Debian avec outils</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Apache, PHP, Samba, PostgreSQL et Git sur la VM.</p>
+                        <a href="assets/Cours/Developpement/procedure_configuration_debian.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-success">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-success bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-success fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Démarrer un projet Symfony (MVC + CRUD)</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Création du projet et premier CRUD de bout en bout.</p>
+                        <a href="assets/Cours/Developpement/procedure_demarrer_projet_symfony.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-success">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-success bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-success fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Création d&#x27;entité et relation</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Créer une entité Doctrine et la relier à une autre.</p>
+                        <a href="assets/Cours/Developpement/procedure_creation_entite_relation.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-success">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-success bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-success fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Gestion des relations entre entités</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Mettre en œuvre et manipuler les relations dans l&#x27;application.</p>
+                        <a href="assets/Cours/Developpement/procedure_gestion_relations.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-success">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-success bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-success fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Gestion avancée des entités</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Relations complexes, contraintes et cascade.</p>
+                        <a href="assets/Cours/Developpement/procedure_gestion_avancee_entites.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-success">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-success bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-success fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">TP5 – Catégorie et ceintures des adhérents</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Affichage d&#x27;une catégorie avec ses adhérents et gestion des ceintures (entité Obtenir).</p>
+                        <a href="assets/Cours/Developpement/procedure_tp5_categorie_ceintures.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-success">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <h3 class="h5 fw-semibold mt-4 mb-1">Fiches mémo et exercices</h3>
+        <div class="mb-3"></div>
+        <div class="row g-3 mb-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-warning bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-warning fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Fiche récapitulative Symfony</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Les points essentiels à retenir sur Symfony.</p>
+                        <a href="assets/Cours/Developpement/memo_recap_symfony.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-warning">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-warning bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-warning fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Le langage Twig</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Fiche de base sur la syntaxe de Twig.</p>
+                        <a href="assets/Cours/Developpement/memo_twig.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-warning">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-warning bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-warning fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Le code en Symfony</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Procédure et extraits de code.</p>
+                        <a href="assets/Cours/Developpement/memo_code_symfony.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-warning">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-warning bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-warning fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Exercice sur les requêtes DQL</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Requêtes DQL de Doctrine.</p>
+                        <a href="assets/Cours/Developpement/exercice_dql.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-warning">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+        <h3 class="h5 fw-semibold mt-4 mb-1">Projets et activités de programmation</h3>
+        <p class="text-secondary small mb-3">Programmation objet en Java, framework CodeIgniter 4 et projet en binôme.</p>
+        <div class="row g-4">
+        <div class="col-lg-4">
+            <div class="card h-100 border shadow-sm"><div class="card-body p-4">
+                <span class="badge bg-warning bg-opacity-10 text-warning mb-2">AP – Septembre 2026</span>
+                <h3 class="h6 fw-bold">Initiation à CodeIgniter 4</h3>
+                <p class="text-secondary small">Prise en main du framework PHP CodeIgniter 4 à travers le projet initiationCI.</p>
+                <ul class="small text-secondary ps-3"><li class="mb-1">Installation et architecture MVC</li><li class="mb-1">Contrôleurs, vues et helpers</li><li class="mb-1">Modèles, session et base de données</li><li class="mb-1">Filtres, validation des données et Ajax</li></ul>
+                <div><span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning border-opacity-25 fw-normal me-1 mb-1">PHP</span><span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning border-opacity-25 fw-normal me-1 mb-1">CodeIgniter 4</span><span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning border-opacity-25 fw-normal me-1 mb-1">MVC</span></div>
+            </div></div>
+        </div>
+        <div class="col-lg-4">
+            <div class="card h-100 border shadow-sm"><div class="card-body p-4">
+                <span class="badge bg-primary bg-opacity-10 text-primary mb-2">AP en binôme – Octobre à décembre 2026</span>
+                <h3 class="h6 fw-bold">Application « ecocert-certificats »</h3>
+                <p class="text-secondary small">Application web de gestion de certificats, développée en binôme avec une méthode agile (sprints et livrables par itération).</p>
+                <ul class="small text-secondary ps-3"><li class="mb-1">User story : enregistrer un nouveau certificat</li><li class="mb-1">Formulaire d&#x27;enregistrement avec insertion en base</li><li class="mb-1">Page de saisie des produits liés au certificat</li><li class="mb-1">Travail sur ma propre branche Git</li></ul>
+                <div><span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal me-1 mb-1">CodeIgniter 4</span><span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal me-1 mb-1">SQL Server</span><span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal me-1 mb-1">NetBeans</span><span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal me-1 mb-1">Git</span><span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal me-1 mb-1">Agile</span></div>
+            </div></div>
+        </div>
+        <div class="col-lg-4">
+            <div class="card h-100 border shadow-sm"><div class="card-body p-4">
+                <span class="badge bg-success bg-opacity-10 text-success mb-2">TP – Septembre 2026</span>
+                <h3 class="h6 fw-bold">Projet GEA – Programmation objet</h3>
+                <p class="text-secondary small">Gestion d&#x27;exploitations agricoles en Java : modélisation par des classes et tests unitaires.</p>
+                <ul class="small text-secondary ps-3"><li class="mb-1">Classes Tiers, PersonnePhysique, PersonneMorale</li><li class="mb-1">Exploitation, GAEC, Associe et Commune</li><li class="mb-1">Héritage entre classes</li><li class="mb-1">Tests unitaires avec JUnit</li></ul>
+                <div><span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal me-1 mb-1">Java</span><span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal me-1 mb-1">POO</span><span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal me-1 mb-1">JUnit</span></div>
+            </div></div>
+        </div>
+        
+        </div>
+    </section>
+    <section class="tab-pane fade" id="support" role="tabpanel">
+        <p class="text-secondary">Gestion de parc, administration système et infrastructure : <strong>GLPI</strong>, <strong>ITIL</strong>, <strong>RAID</strong> et <strong>cloud</strong>.</p>
+        
+        <h3 class="h5 fw-semibold mt-4 mb-1">Documents</h3>
+        <div class="mb-3"></div>
+        <div class="row g-3 mb-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-info bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-info fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Gestion de parc et ITIL</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Fiche du cours sur la gestion de parc informatique et les bonnes pratiques ITIL.</p>
+                        <a href="assets/Cours/Support/gestion_de_parc_itil.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-info">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-info bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-info fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Procédure d&#x27;installation de GLPI</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Installation et configuration de GLPI sur un serveur Debian (Apache, MariaDB, PHP), puis gestion des tickets.</p>
+                        <a href="assets/Cours/Support/procedure_glpi.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-info">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-info bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-info fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Mettre en place un RAID</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Procédure de mise en place d&#x27;un RAID logiciel.</p>
+                        <a href="assets/Cours/Support/mettre_en_place_un_raid.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-info">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-info bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-info fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Fiche de révision – RAID logiciel avec mdadm</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Niveaux de RAID et commandes mdadm à connaître.</p>
+                        <a href="assets/Cours/Support/revision_raid_mdadm.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-info">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm hover-lift">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex gap-3 align-items-start mb-2">
+                            <div class="rounded-2 bg-info bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:40px;height:40px;"><i class="bi bi-file-earmark-pdf text-info fs-5"></i></div>
+                            <h4 class="h6 fw-semibold mb-0">Cloud privé, cloud public et continuité d&#x27;activité</h4>
+                        </div>
+                        <p class="text-secondary small flex-grow-1">Travail sur les types de cloud et la continuité d&#x27;activité.</p>
+                        <a href="assets/Cours/Support/cloud_prive_public.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline-info">Ouvrir le PDF <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+        <h3 class="h5 fw-semibold mt-4 mb-3">Autres travaux</h3>
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="card h-100 border shadow-sm"><div class="card-body p-4">
+                    <span class="badge bg-info bg-opacity-10 text-info mb-2">Cours – Support</span>
+                    <h4 class="h6 fw-bold">Sauvegardes</h4>
+                    <p class="text-secondary small">Stratégies de sauvegarde et de stockage des données d&#x27;une organisation.</p>
+                    <ul class="small text-secondary ps-3"><li class="mb-1">Sauvegarde complète, différentielle et incrémentielle</li><li class="mb-1">Exercice de stockage : choisir et planifier une stratégie</li><li class="mb-1">Lien avec la gestion de parc et ITIL</li></ul>
+                    <div><span class="badge rounded-pill bg-info bg-opacity-10 text-info border border-info border-opacity-25 fw-normal me-1 mb-1">Sauvegarde</span><span class="badge rounded-pill bg-info bg-opacity-10 text-info border border-info border-opacity-25 fw-normal me-1 mb-1">Stockage</span><span class="badge rounded-pill bg-info bg-opacity-10 text-info border border-info border-opacity-25 fw-normal me-1 mb-1">ITIL</span></div>
+                </div></div>
+            </div>
+        </div>
+    </section>
+    <section class="tab-pane fade" id="cyber" role="tabpanel">
+        <p class="text-secondary">Les bases de la cybersécurité, de la formation à la mise en pratique dans mes projets.</p>
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="card h-100 border shadow-sm"><div class="card-body p-4">
+                    <span class="badge bg-danger bg-opacity-10 text-danger mb-2">Formation</span>
+                    <h4 class="h6 fw-bold">Certifications cybersécurité</h4>
+                    <p class="text-secondary small">Parcours suivis en autonomie pour acquérir les bases de la sécurité des systèmes d&#x27;information.</p>
+                    <ul class="small text-secondary ps-3"><li class="mb-1">SecNumacadémie (ANSSI)</li><li class="mb-1">Introduction à la cybersécurité</li><li class="mb-1">Bases de la sécurité numérique</li></ul>
+                    <div><span class="badge rounded-pill bg-danger bg-opacity-10 text-danger border border-danger border-opacity-25 fw-normal me-1 mb-1">ANSSI</span><span class="badge rounded-pill bg-danger bg-opacity-10 text-danger border border-danger border-opacity-25 fw-normal me-1 mb-1">Cybersécurité</span></div><a href="certifications.html" class="btn btn-sm btn-outline-danger mt-3">Voir mes certifications <i class="bi bi-arrow-right ms-1"></i></a>
+                </div></div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card h-100 border shadow-sm"><div class="card-body p-4">
+                    <span class="badge bg-warning bg-opacity-10 text-warning mb-2">TP – Décembre 2026</span>
+                    <h4 class="h6 fw-bold">Entraînement type épreuve de cybersécurité</h4>
+                    <p class="text-secondary small">Sujet d&#x27;entraînement dans les conditions de l&#x27;épreuve du BTS SIO, qui combine sécurité et développement.</p>
+                    <ul class="small text-secondary ps-3"><li class="mb-1">Questions de cybersécurité</li><li class="mb-1">Requêtes SQL et modélisation MCD / MLD</li><li class="mb-1">Code, programmation objet et architecture MVC</li></ul>
+                    <div><span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning border-opacity-25 fw-normal me-1 mb-1">Cybersécurité</span><span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning border-opacity-25 fw-normal me-1 mb-1">SQL</span><span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning border-opacity-25 fw-normal me-1 mb-1">POO</span><span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning border-opacity-25 fw-normal me-1 mb-1">MVC</span></div>
+                </div></div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card h-100 border shadow-sm"><div class="card-body p-4">
+                    <span class="badge bg-success bg-opacity-10 text-success mb-2">Projets</span>
+                    <h4 class="h6 fw-bold">Sécurité dans mes réalisations</h4>
+                    <p class="text-secondary small">La sécurité appliquée aux applications que j&#x27;ai développées.</p>
+                    <ul class="small text-secondary ps-3"><li class="mb-1">Authentification et stratégie de mots de passe (Mille Nuits)</li><li class="mb-1">Vérifications côté serveur et protection des accès (Congés, Visiteur)</li><li class="mb-1">Accessibilité et bonnes pratiques (site WordPress)</li></ul>
+                    <div><span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal me-1 mb-1">Authentification</span><span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal me-1 mb-1">Sécurité applicative</span></div><a href="projets.html" class="btn btn-sm btn-outline-success mt-3">Voir mes projets <i class="bi bi-arrow-right ms-1"></i></a>
+                </div></div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <h2 class="h4 fw-light text-uppercase mb-4">Compétences techniques</h2>
+    <!-- Pour ajouter une compétence : ajouter un <span class="badge ..."> dans la carte concernée (copier-coller un existant) -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border shadow-sm p-4">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-2 bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:44px;height:44px;"><i class="bi bi-code-slash text-primary fs-5"></i></div>
+                    <h3 class="h6 fw-semibold mb-0">Langages</h3>
+                </div>
+                <div><span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Python</span><span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">PHP 8</span><span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">JavaScript</span><span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">SQL</span><span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">HTML5 / CSS3</span><span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Java</span><span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">C#</span></div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border shadow-sm p-4">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-2 bg-success bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:44px;height:44px;"><i class="bi bi-box text-success fs-5"></i></div>
+                    <h3 class="h6 fw-semibold mb-0">Frameworks & bibliothèques</h3>
+                </div>
+                <div><span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Django</span><span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Bootstrap 5</span><span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">jQuery</span><span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">FullCalendar</span><span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Symfony</span><span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">CodeIgniter 4</span><span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Architecture MVC</span></div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border shadow-sm p-4">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-2 bg-warning bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:44px;height:44px;"><i class="bi bi-database text-warning fs-5"></i></div>
+                    <h3 class="h6 fw-semibold mb-0">Bases de données</h3>
+                </div>
+                <div><span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">MariaDB / MySQL</span><span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">SQLite</span><span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">phpMyAdmin</span><span class="badge rounded-pill bg-warning bg-opacity-10 text-warning border border-warning border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Modélisation MCD / MLD</span></div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border shadow-sm p-4">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-2 bg-info bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:44px;height:44px;"><i class="bi bi-tools text-info fs-5"></i></div>
+                    <h3 class="h6 fw-semibold mb-0">Outils & environnements</h3>
+                </div>
+                <div><span class="badge rounded-pill bg-info bg-opacity-10 text-info border border-info border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Git</span><span class="badge rounded-pill bg-info bg-opacity-10 text-info border border-info border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">GitLab</span><span class="badge rounded-pill bg-info bg-opacity-10 text-info border border-info border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">GitHub</span><span class="badge rounded-pill bg-info bg-opacity-10 text-info border border-info border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">XAMPP / Apache</span><span class="badge rounded-pill bg-info bg-opacity-10 text-info border border-info border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Figma</span><span class="badge rounded-pill bg-info bg-opacity-10 text-info border border-info border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Notion</span><span class="badge rounded-pill bg-info bg-opacity-10 text-info border border-info border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Draw.io</span><span class="badge rounded-pill bg-info bg-opacity-10 text-info border border-info border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Trello</span><span class="badge rounded-pill bg-info bg-opacity-10 text-info border border-info border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">WordPress</span></div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border shadow-sm p-4">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-2 bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:44px;height:44px;"><i class="bi bi-hdd-network text-secondary fs-5"></i></div>
+                    <h3 class="h6 fw-semibold mb-0">Systèmes & réseaux</h3>
+                </div>
+                <div><span class="badge rounded-pill bg-secondary bg-opacity-10 text-secondary border border-secondary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Linux</span><span class="badge rounded-pill bg-secondary bg-opacity-10 text-secondary border border-secondary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Windows Server</span><span class="badge rounded-pill bg-secondary bg-opacity-10 text-secondary border border-secondary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">GLPI</span><span class="badge rounded-pill bg-secondary bg-opacity-10 text-secondary border border-secondary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Inventaire &amp; schémas réseau</span><span class="badge rounded-pill bg-secondary bg-opacity-10 text-secondary border border-secondary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Notions ITIL</span></div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border shadow-sm p-4">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-2 bg-danger bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:44px;height:44px;"><i class="bi bi-shield-lock text-danger fs-5"></i></div>
+                    <h3 class="h6 fw-semibold mb-0">Cybersécurité</h3>
+                </div>
+                <div><span class="badge rounded-pill bg-danger bg-opacity-10 text-danger border border-danger border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Authentification sécurisée</span><span class="badge rounded-pill bg-danger bg-opacity-10 text-danger border border-danger border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Bonnes pratiques ANSSI</span><span class="badge rounded-pill bg-danger bg-opacity-10 text-danger border border-danger border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Gestion des mots de passe</span><span class="badge rounded-pill bg-danger bg-opacity-10 text-danger border border-danger border-opacity-25 fw-normal px-3 py-2 me-1 mb-2" style="font-size:13px;">Veille sur le RGPD et l'AI Act</span></div>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="h4 fw-light text-uppercase mb-2">Référentiel du BTS SIO</h2>
+    <p class="text-secondary mb-4">Les compétences visées par le diplôme, avec la réalisation de mon portfolio qui l'illustre.</p>
+    <div class="row g-4 mb-5">
+        <div class="col-lg-4">
+            <div class="card h-100 border shadow-sm">
+                <div class="card-body p-4">
+                    <span class="badge bg-primary bg-opacity-10 text-primary mb-2">Bloc 1</span>
+                    <h3 class="h6 fw-bold mb-4">Support et mise à disposition de services informatiques</h3>
+                    <div class="mb-3 pb-3 border-bottom"><div class="small fw-semibold mb-1">Gérer le patrimoine informatique</div><a href="stage-sectronic.html" class="small text-decoration-none text-secondary"><i class="bi bi-arrow-right-short"></i>Inventaire du parc des deux sites SECTRONIC, tableaux et schémas réseau (Draw.io)</a></div><div class="mb-3 pb-3 border-bottom"><div class="small fw-semibold mb-1">Mettre à disposition des utilisateurs un service informatique</div><a href="sectronic-mission-mextend.html" class="small text-decoration-none text-secondary"><i class="bi bi-arrow-right-short"></i>Campagne de tests fonctionnels du banc M-EXTEND avant sa mise en service</a></div><div class="mb-3 pb-3 border-bottom"><div class="small fw-semibold mb-1">Développer la présence en ligne de l'organisation</div><a href="projet-site-plc.html" class="small text-decoration-none text-secondary"><i class="bi bi-arrow-right-short"></i>Site WordPress de présentation du BTS SIO (Figma, SEO, RGAA)</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4">
+            <div class="card h-100 border shadow-sm">
+                <div class="card-body p-4">
+                    <span class="badge bg-success bg-opacity-10 text-success mb-2">Bloc 2 – option SLAM</span>
+                    <h3 class="h6 fw-bold mb-4">Conception et développement d&#x27;applications</h3>
+                    <div class="mb-3 pb-3 border-bottom"><div class="small fw-semibold mb-1">Concevoir et développer une solution applicative</div><a href="stage-sectronic.html" class="small text-decoration-none text-secondary"><i class="bi bi-arrow-right-short"></i>Application Visiteur et application Congés (Django)</a></div><div class="mb-3 pb-3 border-bottom"><div class="small fw-semibold mb-1">Assurer la maintenance corrective ou évolutive d&#x27;une solution applicative</div><a href="projet-millenuits.html" class="small text-decoration-none text-secondary"><i class="bi bi-arrow-right-short"></i>Correction et évolution de la base de données Mille Nuits</a></div><div class="mb-3 pb-3 border-bottom"><div class="small fw-semibold mb-1">Gérer les données</div><a href="projet-millenuits.html" class="small text-decoration-none text-secondary"><i class="bi bi-arrow-right-short"></i>Modélisation et implémentation SQL sous MariaDB</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4">
+            <div class="card h-100 border shadow-sm">
+                <div class="card-body p-4">
+                    <span class="badge bg-danger bg-opacity-10 text-danger mb-2">Bloc 3</span>
+                    <h3 class="h6 fw-bold mb-4">Cybersécurité des services informatiques</h3>
+                    <div class="mb-3 pb-3 border-bottom"><div class="small fw-semibold mb-1">Protéger les données à caractère personnel</div><a href="projet-millenuits.html" class="small text-decoration-none text-secondary"><i class="bi bi-arrow-right-short"></i>Système d&#x27;authentification avec stratégie de mots de passe</a></div><div class="mb-3 pb-3 border-bottom"><div class="small fw-semibold mb-1">Garantir la disponibilité, l&#x27;intégrité et la confidentialité des services</div><a href="certifications.html" class="small text-decoration-none text-secondary"><i class="bi bi-arrow-right-short"></i>Certifications SecNumacadémie et Introduction à la cybersécurité</a></div><div class="mb-3 pb-3 border-bottom"><div class="small fw-semibold mb-1">Assurer la cybersécurité d&#x27;une solution applicative</div><a href="sectronic-mission-conges.html" class="small text-decoration-none text-secondary"><i class="bi bi-arrow-right-short"></i>Vérifications côté serveur (chevauchements, double soumission, accès protégés)</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="h4 fw-light text-uppercase mb-4">Savoir-être</h2>
+    <div class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-4">
+            <div class="d-flex gap-3 align-items-start">
+                <div class="rounded-circle bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:44px;height:44px;"><i class="bi bi-people text-primary fs-5"></i></div>
+                <div><div class="fw-semibold">Travail en équipe</div><div class="text-secondary small">Projets réalisés en binôme et en groupe, en méthode agile.</div></div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="d-flex gap-3 align-items-start">
+                <div class="rounded-circle bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:44px;height:44px;"><i class="bi bi-file-earmark-text text-primary fs-5"></i></div>
+                <div><div class="fw-semibold">Documentation</div><div class="text-secondary small">Rédaction de procédures d'installation, de documentation technique et de fiches de recette.</div></div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="d-flex gap-3 align-items-start">
+                <div class="rounded-circle bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:44px;height:44px;"><i class="bi bi-bug text-primary fs-5"></i></div>
+                <div><div class="fw-semibold">Rigueur et tests</div><div class="text-secondary small">Tests fonctionnels, cas limites, classification des anomalies par sévérité.</div></div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="d-flex gap-3 align-items-start">
+                <div class="rounded-circle bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:44px;height:44px;"><i class="bi bi-chat-left-text text-primary fs-5"></i></div>
+                <div><div class="fw-semibold">Communication</div><div class="text-secondary small">Rapports structurés à destination des développeurs et du référent SI.</div></div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="d-flex gap-3 align-items-start">
+                <div class="rounded-circle bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:44px;height:44px;"><i class="bi bi-lightbulb text-primary fs-5"></i></div>
+                <div><div class="fw-semibold">Autonomie</div><div class="text-secondary small">Prise en main d'un intranet existant et développement de nouvelles fonctions en stage.</div></div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="d-flex gap-3 align-items-start">
+                <div class="rounded-circle bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:44px;height:44px;"><i class="bi bi-binoculars text-primary fs-5"></i></div>
+                <div><div class="fw-semibold">Curiosité</div><div class="text-secondary small">Veille régulière sur l'IA, la data et le cloud.</div></div>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="h4 fw-light text-uppercase mb-4">Langues et divers</h2>
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card border shadow-sm p-4 h-100">
+                <h3 class="h6 fw-semibold mb-3"><i class="bi bi-translate text-primary me-2"></i>Langues</h3>
+                <div class="d-flex justify-content-between border-bottom pb-2 mb-2"><span>Français</span><span class="text-secondary small">Langue maternelle</span></div>
+                <div class="d-flex justify-content-between border-bottom pb-2 mb-2"><span>Anglais</span><span class="text-secondary small">Intermédiaire</span></div>
+                <div class="d-flex justify-content-between"><span>Espagnol</span><span class="text-secondary small">Intermédiaire</span></div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card border shadow-sm p-4 h-100">
+                <h3 class="h6 fw-semibold mb-3"><i class="bi bi-car-front text-primary me-2"></i>Divers</h3>
+                <div class="d-flex justify-content-between"><span>Permis B</span><span class="text-secondary small">Véhicule personnel</span></div>
+            </div>
+        </div>
+    </div>
+</main>
+<footer class='text-center'>
+    <p>&copy; GANGNEUX Hugo - 2026</p>
+
+</footer>        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </body>
+    
+</html>

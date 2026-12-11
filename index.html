@@ -11,7 +11,7 @@
     </head>
     <body>
         
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm">
   <div class="container-fluid">
     <a class="navbar-brand" href="index.html">Hugo GANGNEUX</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
@@ -32,6 +32,9 @@
           <a class="nav-link" href="stages.html">Stages</a>
         </li>
         <li class="nav-item">
+          <a class="nav-link" href="competences.html">Compétences</a>
+        </li>
+        <li class="nav-item">
           <a class="nav-link" href="veille.html">Veille technologique</a>
         </li>
         <li class="nav-item">
@@ -45,42 +48,122 @@
     </div>
   </div>
 </nav><main class="container-fluid p-0">
-    <div class="row g-0 vh-100">
-        
-        <div class="col-lg-3 d-none d-lg-block">
-            <img src="#" 
-                 alt="Photo" 
-                 class="w-100 h-100 object-fit-cover"> 
-                 </div>
+    <div class="row g-0 min-vh-100">
+
+        <!-- Colonne gauche : pour mettre ta photo, remplace tout le contenu de ce bloc par :
+             <img src="assets/photo.jpg" alt="Photo de Hugo" class="w-100 h-100 object-fit-cover"> -->
+        <div class="col-lg-4 d-none d-lg-flex align-items-center justify-content-center text-white"
+             style="background: linear-gradient(160deg, #0d6efd 0%, #001eff 100%);">
+            <div class="text-center">
+                <div class="rounded-circle border border-4 border-white border-opacity-50 d-flex align-items-center justify-content-center mx-auto mb-4"
+                     style="width:190px;height:190px;font-size:4.5rem;font-weight:300;letter-spacing:4px;background:rgba(255,255,255,.12);">HG</div>
+                <div class="text-uppercase small" style="letter-spacing:4px;opacity:.85;">Portfolio</div>
+            </div>
+        </div>
 
         <div class="col-12 col-lg-8 d-flex align-items-center bg-white">
-            
-            <div class="p-5 ms-lg-5">
-                
+
+            <div class="p-4 p-md-5 ms-lg-4">
+
+                <div class="mb-4">
+                    <span class="badge rounded-pill bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 fw-normal px-3 py-2 me-1 mb-2">BTS SIO option SLAM</span>
+                    <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-normal px-3 py-2 me-1 mb-2">2<sup>e</sup> année</span>
+                    <span class="badge rounded-pill bg-secondary bg-opacity-10 text-secondary border border-secondary border-opacity-25 fw-normal px-3 py-2 mb-2"><i class="bi bi-geo-alt me-1"></i>Tours</span>
+                </div>
+
                 <h1 class="display-2 fw-normal text-dark mb-2">
                     GANGNEUX Hugo
                 </h1>
-                
-                <h2 class="h6 text-secondary mb-5">
+
+                <h2 class="h6 text-secondary mb-4">
                     ÉTUDIANT EN BTS SIO
                 </h2>
-                
-                <p class="text-muted mb-5 fs-5 w-75">
+
+                <p class="text-muted mb-5 fs-5" style="max-width:36rem;">
                     Passionné par l'informatique et les technologies de demain, je m'épanouis 
                     dans la programmation, la gestion des données...
                 </p>
 
-                <a href="#" class="btn btn-outline-primary btn-lg rounded-0 px-4 py-2">
-                    Télécharger mon CV
-                </a>
-                
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="projets.html" class="btn btn-primary btn-lg rounded-0 px-4 py-2">
+                        Voir mes projets <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                    <a href="contact.html" class="btn btn-outline-primary btn-lg rounded-0 px-4 py-2">
+                        Me contacter
+                    </a>
+                    <a href="#" class="btn btn-outline-secondary btn-lg rounded-0 px-4 py-2">
+                        <i class="bi bi-download me-1"></i>Mon CV
+                    </a>
+                </div>
+
             </div>
         </div>
 
     </div>
+
+    <!-- Accès rapide -->
+    <section class="bg-body-tertiary py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="display-6 fw-light text-uppercase">Explorer mon portfolio</h1>
+                <div class="border-top border-primary border-4 w-25 mx-auto"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-sm-6 col-lg-4">
+                    <a href="projets.html" class="text-decoration-none">
+                        <div class="card h-100 border-0 shadow-sm hover-lift p-4 d-flex flex-row align-items-center gap-3">
+                            <div class="rounded-3 bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:56px;height:56px;"><i class="bi bi-kanban text-primary fs-3"></i></div>
+                            <div><div class="fw-semibold text-dark">Projets</div><div class="text-secondary small">Mille Nuits, site WordPress du BTS SIO</div></div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a href="stages.html" class="text-decoration-none">
+                        <div class="card h-100 border-0 shadow-sm hover-lift p-4 d-flex flex-row align-items-center gap-3">
+                            <div class="rounded-3 bg-success bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:56px;height:56px;"><i class="bi bi-briefcase text-success fs-3"></i></div>
+                            <div><div class="fw-semibold text-dark">Stages</div><div class="text-secondary small">Stage chez SECTRONIC et missions réalisées</div></div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a href="competences.html" class="text-decoration-none">
+                        <div class="card h-100 border-0 shadow-sm hover-lift p-4 d-flex flex-row align-items-center gap-3">
+                            <div class="rounded-3 bg-warning bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:56px;height:56px;"><i class="bi bi-stars text-warning fs-3"></i></div>
+                            <div><div class="fw-semibold text-dark">Compétences</div><div class="text-secondary small">Ce que je fais en cours et mes compétences</div></div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a href="veille.html" class="text-decoration-none">
+                        <div class="card h-100 border-0 shadow-sm hover-lift p-4 d-flex flex-row align-items-center gap-3">
+                            <div class="rounded-3 bg-info bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:56px;height:56px;"><i class="bi bi-binoculars text-info fs-3"></i></div>
+                            <div><div class="fw-semibold text-dark">Veille technologique</div><div class="text-secondary small">IA, data, big data et cloud</div></div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a href="certifications.html" class="text-decoration-none">
+                        <div class="card h-100 border-0 shadow-sm hover-lift p-4 d-flex flex-row align-items-center gap-3">
+                            <div class="rounded-3 bg-danger bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:56px;height:56px;"><i class="bi bi-patch-check text-danger fs-3"></i></div>
+                            <div><div class="fw-semibold text-dark">Certifications</div><div class="text-secondary small">Cybersécurité, Python, Linux, Git…</div></div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a href="contact.html" class="text-decoration-none">
+                        <div class="card h-100 border-0 shadow-sm hover-lift p-4 d-flex flex-row align-items-center gap-3">
+                            <div class="rounded-3 bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0" style="width:56px;height:56px;"><i class="bi bi-envelope text-secondary fs-3"></i></div>
+                            <div><div class="fw-semibold text-dark">Contact</div><div class="text-secondary small">E-mail, GitHub et LinkedIn</div></div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <div class="row g-0 vh-100">
     
-    <div class="text-center mb-5">
+    <div class="text-center mb-5 pt-5">
         <h1 class="display-4 fw-light text-uppercase tracking-widest">Mon Parcours</h1>
         <div class="border-top border-primary border-4 w-25 mx-auto"></div>
     </div>
@@ -93,7 +176,7 @@
                 <div class="col-md-5 text-md-end pe-md-5 order-2 order-md-1 card-card">
                     <div class="card border-0 shadow-sm hover-lift bg-white p-4">
                         <h2 class="h5 fw-bold text-primary mb-1">Lycée Paul-Louis Courier, Tours</h2>
-                        <h3 class="h6 fw-normal text-muted mb-3">2025 - 2026</h3>
+                        <h3 class="h6 fw-normal text-muted mb-3">2025 - 2027</h3>
                         <p class="mb-0 text-secondary">BTS SIO (Cybersécurité et Services Informatiques aux Organisations)</p>
                         <div class="card-link mt-3 pt-2 border-top border-primary border-4">
                             <a href="bts-sio.html" target="_blank" class="text-primary fw-bold text-decoration-none">
